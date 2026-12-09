@@ -85,16 +85,16 @@
    Change a variable once here, and every place that uses it changes. */
 :root {
     /* ----- Your assistant's main colors ----- */
-    --primary-color: #fdaf88;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
-    --secondary-color: #fbfafb; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
-    --accent: #ffd166;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
+    --primary-color: #faae88;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
+    --secondary-color: #f7f5f7; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
+    --accent: #fee09b;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
 
     /* ----- Backgrounds & text ----- */
-    --background: #f9ace5;      /* The color behind the whole page (dark navy). */
-    --surface: #fcb599;         /* The color of the big cards: the chat box. */
-    --surface-2: #ff88f7;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
-    --text-primary: #80e1f9;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
-    --text-secondary: #d6d9fa;  /* Softer text color (light lavender) for labels and small notes. */
+    --background: #fcc8ee;      /* The color behind the whole page (dark navy). */
+    --surface: #ffbba1;         /* The color of the big cards: the chat box. */
+    --surface-2: #976594;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
+    --text-primary: #00ccff;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
+    --text-secondary: #192074;  /* Softer text color (light lavender) for labels and small notes. */
 
     /* ----- The emoji your assistant uses as its face ----- */
     /* --bot-face: "🦄"; */       /* Shown in the round badge at the top AND next to every bot message. Swap in any emoji, like "🦄", "🐱" or "🌟". Keep the quotation marks! */
